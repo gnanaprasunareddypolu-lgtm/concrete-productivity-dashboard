@@ -1,0 +1,4 @@
+﻿Activity,Building,Location,Total_Planned_Quantity,Unit,Planned_Start_Date,Planned_Finish_Date,Quantity_Complete_At_Start
+Concrete,Building A,Floors 1-3,900,CY,2026-09-01,2026-10-20,450
+Drywall,Building A,Floors 1-3,4200,SF,2026-09-05,2026-11-10,2310
+Piping,Building A,Floors 1-3,2800,LF,2026-09-10,2026-11-20,1450

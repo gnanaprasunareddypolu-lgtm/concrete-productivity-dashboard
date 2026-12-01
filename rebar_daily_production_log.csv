@@ -1,0 +1,31 @@
+Date,Project_ID,Building,Floor,Activity,Crew_ID,Crew_Size,Crew_Hours,Planned_Quantity,Actual_Quantity,Unit,Weather,Temperature_C,Delay_Hours,Delay_Reason,Planned_Work,PPC_Task_Complete
+2026-09-01,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,17,tons,Sunny,22,0,None,Install planned rebar,No
+2026-09-04,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,19,tons,Sunny,23,0,None,Install planned rebar,Yes
+2026-09-07,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,18,tons,Cloudy,21,0,None,Install planned rebar,Yes
+2026-09-10,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,16,tons,Sunny,24,2,Rebar delivery,Install planned rebar,No
+2026-09-13,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,18,tons,Rainy,19,0,None,Install planned rebar,Yes
+2026-09-16,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,20,tons,Sunny,22,0,None,Install planned rebar,Yes
+2026-09-19,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,17,tons,Sunny,23,3,Crew coordination,Install planned rebar,No
+2026-09-22,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,15,tons,Cloudy,20,0,None,Install planned rebar,No
+2026-09-25,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,19,tons,Sunny,24,0,None,Install planned rebar,Yes
+2026-09-28,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,18,tons,Sunny,22,0,None,Install planned rebar,Yes
+2026-10-01,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,17,tons,Sunny,21,1,Material delay,Install planned rebar,No
+2026-10-04,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,18,tons,Rainy,18,0,None,Install planned rebar,Yes
+2026-10-07,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,16,tons,Sunny,23,0,None,Install planned rebar,No
+2026-10-10,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,19,tons,Cloudy,24,2,Rebar delivery,Install planned rebar,Yes
+2026-10-13,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,18,tons,Sunny,22,0,None,Install planned rebar,Yes
+2026-10-16,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,14,tons,Rainy,19,4,Weather,Install planned rebar,No
+2026-10-19,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,20,tons,Sunny,25,0,None,Install planned rebar,Yes
+2026-10-22,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,18,tons,Sunny,23,0,None,Install planned rebar,Yes
+2026-10-25,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,17,tons,Cloudy,20,0,None,Install planned rebar,No
+2026-10-28,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,19,tons,Sunny,24,1,Material delay,Install planned rebar,Yes
+2026-10-31,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,18,tons,Sunny,22,0,None,Install planned rebar,Yes
+2026-11-03,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,16,tons,Rainy,18,0,None,Install planned rebar,No
+2026-11-06,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,18,tons,Sunny,23,3,Crew coordination,Install planned rebar,Yes
+2026-11-09,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,20,tons,Cloudy,21,0,None,Install planned rebar,Yes
+2026-11-12,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,17,tons,Sunny,24,0,None,Install planned rebar,No
+2026-11-15,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,18,tons,Sunny,25,2,Rebar delivery,Install planned rebar,Yes
+2026-11-18,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,15,tons,Rainy,19,0,None,Install planned rebar,No
+2026-11-21,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,19,tons,Sunny,22,0,None,Install planned rebar,Yes
+2026-11-24,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,18,tons,Cloudy,20,0,None,Install planned rebar,Yes
+2026-11-27,P001,Building A,Rebar,Rebar,Crew-RB,7,56,18,17,tons,Sunny,23,0,None,Install planned rebar,No

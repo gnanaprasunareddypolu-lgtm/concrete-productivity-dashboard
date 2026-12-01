@@ -1,0 +1,31 @@
+Date,Project_ID,Building,Floor,Activity,Crew_ID,Crew_Size,Crew_Hours,Planned_Quantity,Actual_Quantity,Unit,Weather,Temperature_C,Delay_Hours,Delay_Reason,Planned_Work,PPC_Task_Complete
+2026-09-01,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,242,SF,Sunny,22,0,None,Install planned formwork,Yes
+2026-09-04,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,255,SF,Sunny,23,0,None,Install planned formwork,Yes
+2026-09-07,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,238,SF,Cloudy,21,0,None,Install planned formwork,Yes
+2026-09-10,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,250,SF,Sunny,24,0,None,Install planned formwork,Yes
+2026-09-13,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,220,SF,Rainy,19,3,Weather,Install planned formwork,No
+2026-09-16,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,260,SF,Sunny,22,0,None,Install planned formwork,Yes
+2026-09-19,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,248,SF,Sunny,23,0,None,Install planned formwork,Yes
+2026-09-22,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,235,SF,Cloudy,20,2,Formwork adjustment,Install planned formwork,No
+2026-09-25,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,250,SF,Sunny,24,0,None,Install planned formwork,Yes
+2026-09-28,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,245,SF,Sunny,22,0,None,Install planned formwork,Yes
+2026-10-01,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,258,SF,Sunny,21,0,None,Install planned formwork,Yes
+2026-10-04,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,230,SF,Rainy,18,4,Weather,Install planned formwork,No
+2026-10-07,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,250,SF,Sunny,23,0,None,Install planned formwork,Yes
+2026-10-10,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,252,SF,Cloudy,24,0,None,Install planned formwork,Yes
+2026-10-13,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,240,SF,Sunny,22,1,Material delay,Install planned formwork,Yes
+2026-10-16,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,225,SF,Rainy,19,3,Weather,Install planned formwork,No
+2026-10-19,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,260,SF,Sunny,25,0,None,Install planned formwork,Yes
+2026-10-22,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,248,SF,Sunny,23,0,None,Install planned formwork,Yes
+2026-10-25,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,235,SF,Cloudy,20,2,Formwork adjustment,Install planned formwork,No
+2026-10-28,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,250,SF,Sunny,24,0,None,Install planned formwork,Yes
+2026-10-31,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,245,SF,Sunny,22,0,None,Install planned formwork,Yes
+2026-11-03,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,255,SF,Rainy,18,4,Weather,Install planned formwork,Yes
+2026-11-06,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,232,SF,Sunny,23,0,None,Install planned formwork,No
+2026-11-09,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,250,SF,Cloudy,21,0,None,Install planned formwork,Yes
+2026-11-12,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,240,SF,Sunny,24,1,Material delay,Install planned formwork,Yes
+2026-11-15,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,260,SF,Sunny,25,0,None,Install planned formwork,Yes
+2026-11-18,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,248,SF,Rainy,19,3,Weather,Install planned formwork,Yes
+2026-11-21,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,230,SF,Sunny,22,0,None,Install planned formwork,No
+2026-11-24,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,255,SF,Cloudy,20,0,None,Install planned formwork,Yes
+2026-11-27,P001,Building A,Formwork,Formwork,Crew-FW,8,64,250,250,SF,Sunny,23,0,None,Install planned formwork,Yes

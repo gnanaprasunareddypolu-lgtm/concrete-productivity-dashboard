@@ -1,0 +1,91 @@
+﻿Date,Project_ID,Building,Floor,Activity,Crew_ID,Crew_Size,Crew_Hours,Planned_Quantity,Actual_Quantity,Unit,Weather,Temperature_C,Delay_Hours,Delay_Reason,Planned_Work,PPC_Task_Complete
+2026-09-01,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,18.6,CY,Sunny,23.0,0,None,Complete planned daily work,Yes
+2026-09-02,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,44.0,SF,Sunny,18.8,0,None,Complete planned daily work,Yes
+2026-09-03,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,29.2,LF,Cloudy,25.5,0,None,Complete planned daily work,Yes
+2026-09-04,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,17.3,CY,Sunny,19.6,0,None,Complete planned daily work,No
+2026-09-05,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,31.9,SF,Rainy,25.9,0,None,Complete planned daily work,No
+2026-09-06,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,29.3,LF,Sunny,25.3,0,None,Complete planned daily work,Yes
+2026-09-07,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,17.5,CY,Sunny,19.3,0,None,Complete planned daily work,Yes
+2026-09-08,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,39.6,SF,Cloudy,19.4,0,None,Complete planned daily work,No
+2026-09-09,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,30.4,LF,Sunny,22.0,0,None,Complete planned daily work,Yes
+2026-09-10,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,11.3,CY,Rainy,19.0,0,None,Complete planned daily work,No
+2026-09-11,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,44.5,SF,Sunny,18.8,0,None,Complete planned daily work,Yes
+2026-09-12,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,29.1,LF,Sunny,22.2,0,None,Complete planned daily work,Yes
+2026-09-13,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,19.4,CY,Cloudy,21.7,0,None,Complete planned daily work,Yes
+2026-09-14,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,40.6,SF,Sunny,20.4,0,None,Complete planned daily work,No
+2026-09-15,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,21.8,LF,Rainy,19.7,0,None,Complete planned daily work,No
+2026-09-16,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,18.6,CY,Sunny,27.6,0,None,Complete planned daily work,Yes
+2026-09-17,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,45.6,SF,Sunny,21.3,4,Material delay,Complete planned daily work,Yes
+2026-09-18,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,27.9,LF,Cloudy,26.0,0,None,Complete planned daily work,Yes
+2026-09-19,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,18.7,CY,Sunny,26.8,0,None,Complete planned daily work,Yes
+2026-09-20,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,32.1,SF,Rainy,19.3,0,None,Complete planned daily work,No
+2026-09-21,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,25.5,LF,Sunny,24.0,0,None,Complete planned daily work,No
+2026-09-22,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,18.6,CY,Sunny,25.1,0,None,Complete planned daily work,Yes
+2026-09-23,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,40.0,SF,Cloudy,27.8,0,None,Complete planned daily work,No
+2026-09-24,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,29.7,LF,Sunny,26.3,0,None,Complete planned daily work,Yes
+2026-09-25,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,13.8,CY,Rainy,22.1,0,None,Complete planned daily work,No
+2026-09-26,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,44.3,SF,Sunny,27.1,0,None,Complete planned daily work,Yes
+2026-09-27,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,27.1,LF,Sunny,21.1,0,None,Complete planned daily work,No
+2026-09-28,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,16.9,CY,Cloudy,19.2,3,Equipment breakdown,Complete planned daily work,No
+2026-09-29,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,42.6,SF,Sunny,25.8,0,None,Complete planned daily work,Yes
+2026-09-30,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,22.3,LF,Rainy,25.2,0,None,Complete planned daily work,No
+2026-10-01,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,18.9,CY,Sunny,24.6,0,None,Complete planned daily work,Yes
+2026-10-02,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,41.8,SF,Sunny,23.8,0,None,Complete planned daily work,Yes
+2026-10-03,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,30.3,LF,Cloudy,24.9,0,None,Complete planned daily work,Yes
+2026-10-04,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,19.2,CY,Sunny,26.4,0,None,Complete planned daily work,Yes
+2026-10-05,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,28.9,SF,Rainy,21.8,0,None,Complete planned daily work,No
+2026-10-06,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,26.3,LF,Sunny,26.9,0,None,Complete planned daily work,No
+2026-10-07,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,20.9,CY,Sunny,24.1,0,None,Complete planned daily work,Yes
+2026-10-08,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,44.0,SF,Cloudy,19.3,0,None,Complete planned daily work,Yes
+2026-10-09,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,31.3,LF,Sunny,18.0,0,None,Complete planned daily work,Yes
+2026-10-10,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,8.0,CY,Rainy,20.1,2,Rework / quality issue,Complete planned daily work,No
+2026-10-11,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,28.4,SF,Sunny,19.7,2,Rework / quality issue,Complete planned daily work,No
+2026-10-12,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,28.6,LF,Sunny,19.5,0,None,Complete planned daily work,Yes
+2026-10-13,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,17.9,CY,Cloudy,22.3,0,None,Complete planned daily work,Yes
+2026-10-14,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,47.6,SF,Sunny,23.2,4,Material delay,Complete planned daily work,Yes
+2026-10-15,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,19.9,LF,Rainy,26.4,0,None,Complete planned daily work,No
+2026-10-16,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,20.0,CY,Sunny,24.3,0,None,Complete planned daily work,Yes
+2026-10-17,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,46.1,SF,Sunny,23.3,0,None,Complete planned daily work,Yes
+2026-10-18,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,31.0,LF,Cloudy,26.3,0,None,Complete planned daily work,Yes
+2026-10-19,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,19.1,CY,Sunny,27.9,0,None,Complete planned daily work,Yes
+2026-10-20,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,36.5,SF,Rainy,20.2,0,None,Complete planned daily work,No
+2026-10-21,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,29.9,LF,Sunny,27.7,0,None,Complete planned daily work,Yes
+2026-10-22,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,18.1,CY,Sunny,25.5,0,None,Complete planned daily work,Yes
+2026-10-23,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,45.2,SF,Cloudy,25.4,0,None,Complete planned daily work,Yes
+2026-10-24,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,28.1,LF,Sunny,19.3,0,None,Complete planned daily work,Yes
+2026-10-25,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,15.6,CY,Rainy,18.5,0,None,Complete planned daily work,No
+2026-10-26,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,43.9,SF,Sunny,20.1,0,None,Complete planned daily work,Yes
+2026-10-27,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,32.6,LF,Sunny,19.3,0,None,Complete planned daily work,Yes
+2026-10-28,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,20.2,CY,Cloudy,23.5,0,None,Complete planned daily work,Yes
+2026-10-29,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,42.3,SF,Sunny,27.2,3,Equipment breakdown,Complete planned daily work,Yes
+2026-10-30,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,20.7,LF,Rainy,18.4,0,None,Complete planned daily work,No
+2026-10-31,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,17.8,CY,Sunny,26.1,0,None,Complete planned daily work,Yes
+2026-11-01,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,49.5,SF,Sunny,21.5,0,None,Complete planned daily work,Yes
+2026-11-02,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,28.4,LF,Cloudy,27.5,0,None,Complete planned daily work,Yes
+2026-11-03,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,20.5,CY,Sunny,20.9,0,None,Complete planned daily work,Yes
+2026-11-04,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,32.2,SF,Rainy,27.7,0,None,Complete planned daily work,No
+2026-11-05,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,26.9,LF,Sunny,21.0,0,None,Complete planned daily work,No
+2026-11-06,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,16.9,CY,Sunny,25.5,0,None,Complete planned daily work,No
+2026-11-07,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,40.3,SF,Cloudy,20.9,0,None,Complete planned daily work,No
+2026-11-08,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,29.5,LF,Sunny,19.2,0,None,Complete planned daily work,Yes
+2026-11-09,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,13.7,CY,Rainy,23.4,0,None,Complete planned daily work,No
+2026-11-10,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,40.3,SF,Sunny,19.1,0,None,Complete planned daily work,No
+2026-11-11,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,28.1,LF,Sunny,18.2,4,Material delay,Complete planned daily work,Yes
+2026-11-12,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,17.1,CY,Cloudy,19.5,0,None,Complete planned daily work,No
+2026-11-13,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,38.1,SF,Sunny,21.4,0,None,Complete planned daily work,No
+2026-11-14,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,20.1,LF,Rainy,18.3,0,None,Complete planned daily work,No
+2026-11-15,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,19.8,CY,Sunny,22.9,0,None,Complete planned daily work,Yes
+2026-11-16,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,40.8,SF,Sunny,20.2,0,None,Complete planned daily work,Yes
+2026-11-17,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,28.7,LF,Cloudy,27.8,0,None,Complete planned daily work,Yes
+2026-11-18,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,17.0,CY,Sunny,25.2,0,None,Complete planned daily work,No
+2026-11-19,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,29.0,SF,Rainy,27.7,0,None,Complete planned daily work,No
+2026-11-20,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,30.3,LF,Sunny,23.4,0,None,Complete planned daily work,Yes
+2026-11-21,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,16.4,CY,Sunny,18.7,0,None,Complete planned daily work,No
+2026-11-22,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,38.5,SF,Cloudy,18.1,0,None,Complete planned daily work,No
+2026-11-23,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,29.5,LF,Sunny,26.2,0,None,Complete planned daily work,Yes
+2026-11-24,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,12.4,CY,Rainy,21.2,0,None,Complete planned daily work,No
+2026-11-25,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,44.1,SF,Sunny,27.9,0,None,Complete planned daily work,Yes
+2026-11-26,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,30.3,LF,Sunny,23.2,0,None,Complete planned daily work,Yes
+2026-11-27,P001,Building A,Floor 1,Concrete,Crew-1,6,48,18.4,17.7,CY,Cloudy,20.7,0,None,Complete planned daily work,Yes
+2026-11-28,P001,Building A,Floor 2,Drywall,Crew-2,5,40,42.8,44.2,SF,Sunny,27.5,0,None,Complete planned daily work,Yes
+2026-11-29,P001,Building A,Floor 3,Piping,Crew-3,4,32,28.6,22.0,LF,Rainy,21.8,0,None,Complete planned daily work,No

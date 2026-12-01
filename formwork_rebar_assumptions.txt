@@ -1,0 +1,8 @@
+SYNTHETIC DATA - NOT PROFESSOR-PROVIDED
+
+These Formwork and Rebar records were created as illustrative extensions because the professor-provided files did not include Formwork or Rebar records.
+
+Formwork assumptions: SF unit, 8 workers, 64 crew-hours per record, 250 SF planned per record, 7,500 SF total planned.
+Rebar assumptions: ton unit, 7 workers, 56 crew-hours per record, 18 tons planned per record, 540 tons total planned.
+
+The values should be replaced with measured or professor-approved Formwork and Rebar data before final submission if required.

@@ -1,0 +1,7 @@
+Date,Activity,Delay_Reason,Delay_Hours,Description
+2026-09-13,Formwork,Weather,3,Rain interrupted formwork installation
+2026-10-04,Formwork,Weather,4,Rain delayed formwork activity
+2026-10-16,Formwork,Material delay,2,Formwork materials arrived late
+2026-09-07,Rebar,Crew coordination,3,Rebar crew coordination issue
+2026-09-16,Rebar,Weather,4,Weather interrupted rebar placement
+2026-10-28,Rebar,Rebar delivery,3,Rebar delivery arrived late
